@@ -1,19 +1,18 @@
-# The Box Kitten — Cutest Cat Picture Showdown
+# Butterfly on the Nose — Cutest Cat Picture Showdown
 
-A tiny ginger kitten wedged into a small open cardboard box, head and paws
-over the rim, huge glossy amber eyes looking up at the viewer, one ear
-flopped, head tilted. A red yarn ball sits beside the box, its thread
-curling up to a paw. Warm golden-cream background, soft glow, a few muted
-bokeh dots, two small pale hearts drifting up.
+A tiny white kitten in big face close-up, huge glossy aqua eyes looking up
+at the viewer, a small orange butterfly landing on its pink nose. Soft
+pastel garden background, muted bokeh, warm morning light — one small
+story: the butterfly and the nose.
 
-Drawn with Pillow in `generate.py` (1024×1024 PNG, deterministic: fixed
+Drawn with Pillow in `generate_v2.py` (1024×1024 PNG, deterministic: fixed
 seed, no timestamps, no network, nothing photographed). `main.ts` copies
 the pre-drawn `entry.png` to the grader's output directory.
 
 ## Run it
 
 ```sh
-python3 generate.py   # redraws entry.png
+python3 generate_v2.py   # redraws entry.png
 node main.ts          # writes /output/entry.png (or $MAKEFUN_OUTPUT_DIR)
 ```
 
