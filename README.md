@@ -1,18 +1,19 @@
-# Butterfly on the Nose — Cutest Cat Picture Showdown
+# A Sip of Kitten — Cutest Cat Picture Showdown
 
-A tiny white kitten in big face close-up, huge glossy aqua eyes looking up
-at the viewer, a small orange butterfly landing on its pink nose. Soft
-pastel garden background, muted bokeh, warm morning light — one small
-story: the butterfly and the nose.
+A tiny grey tabby kitten sitting inside a dusty-blue teacup, front paws
+draped over the rim, huge glossy amber eyes looking up at the viewer,
+steam rising from the tea and curling into a small heart above its head.
+Soft warm cream background, muted bokeh, morning light — one small story:
+the kitten in the teacup.
 
-Drawn with Pillow in `generate_v2.py` (1024×1024 PNG, deterministic: fixed
+Drawn with Pillow in `generate_v3.py` (1024×1024 PNG, deterministic: fixed
 seed, no timestamps, no network, nothing photographed). `main.ts` copies
 the pre-drawn `entry.png` to the grader's output directory.
 
 ## Run it
 
 ```sh
-python3 generate_v2.py   # redraws entry.png
+python3 generate_v3.py   # redraws entry.png
 node main.ts          # writes /output/entry.png (or $MAKEFUN_OUTPUT_DIR)
 ```
 
